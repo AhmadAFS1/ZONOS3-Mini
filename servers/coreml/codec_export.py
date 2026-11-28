@@ -1,6 +1,6 @@
 """Export the keep2 neural decoder to seven fixed-shape, streaming ML Programs.
 
-One call accepts one 30 Hz codec frame. The transformer stages operate at their
+One call accepts one 15 Hz codec frame. The transformer stages operate at their
 native rates. Carry every returned history/cache into the next call.
 """
 import argparse
